@@ -1,0 +1,63 @@
+1
+00:00:03,208 --> 00:00:07,158
+Peak parcel volume freezes the cheapest carrier solid before noon.
+
+2
+00:00:07,608 --> 00:00:10,344
+Carrier Split maps every ship day as four
+
+3
+00:00:10,344 --> 00:00:13,948
+winter rivers splitting from the warehouse headwaters.
+
+4
+00:00:14,907 --> 00:00:18,100
+Each river is as wide as the parcels it carries,
+
+5
+00:00:18,100 --> 00:00:22,157
+and bank ice thickens as utilisation approaches the hard cap.
+
+6
+00:00:22,607 --> 00:00:25,770
+At one hundred percent, Northstar freezes over and
+
+7
+00:00:25,770 --> 00:00:28,807
+overflow spills into a copper surcharge channel.
+
+8
+00:00:29,610 --> 00:00:34,800
+The Today panel ranks carriers above ninety percent of cap and open exceptions.
+
+9
+00:00:35,250 --> 00:00:39,740
+Selecting Northstar isolates its channel and highlights the overflow surcharge.
+
+10
+00:00:40,551 --> 00:00:44,389
+Raising Northstar capacity in the live what-if thaws
+
+11
+00:00:44,389 --> 00:00:47,931
+the ice and drops total daily spend immediately.
+
+12
+00:00:48,740 --> 00:00:51,962
+Shipments that cannot meet their promise land on the
+
+13
+00:00:51,962 --> 00:00:55,060
+Upgrade desk with the exact express upgrade delta.
+
+14
+00:00:55,510 --> 00:01:01,220
+Approving an express upgrade resolves the exception and keeps the customer promise intact.
+
+15
+00:01:02,021 --> 00:01:05,241
+Every parcel routed at minimum cost, every cap
+
+16
+00:01:05,241 --> 00:01:09,021
+respected, and every exception priced before dispatch.
